@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  background-color: rgb(231, 234, 253);
+  .right {
+    .container {
+      h1 {
+        font-size: 4rem;
+        font-weight: 700;
+        font-family: "DM Sans", sans-serif;
+      }
+      p {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    }
+  }
+}
+#contact {
+  width: 100%;
+  padding-top: 5rem;
+  .up {
+    gap: 1rem;
+    .sec {
+      border-radius: 50px;
+      gap: 20px;
+      .bg-primary {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+
+        img {
+          width: 50px;
+        }
+        .fa-solid {
+          font-size: 50px;
+          color: white;
+          text-align: center;
+        }
+      }
+      h1 {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 700;
+      }
+      a {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        color: rgb(36, 59, 230);
+        font-weight: 700;
+      }
+      p {
+        text-align: center;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 500;
+      }
+    }
+  }
+}
+#start {
+  .container {
+    .right2 {
+      gap: 2rem;
+      flex-direction: column;
+      h1 {
+        font-size: 50px;
+        text-align: center;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
+      }
+      p {
+        font-size: 20px;
+        text-align: center;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
+      }
+      label {
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
+        font-size: 30px;
+      }
+      input {
+        border: 0;
+        font-family: "DM Sans", sans-serif;
+        font-size: 20px;
+        color: rgb(128, 128, 128);
+      }
+      hr {
+        border: 2px solid rgb(14, 13, 13);
+      }
+      button {
+        height: 50px;
+        font-size: 20px;
+      }
+    }
+  }
+}
+#black {
+  .invest {
+    p {
+      font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    pre {
+      font-family: "DM Sans", sans-serif;
+    }
+  }
+  .help {
+    h3 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    a {
+      font-family: "DM Sans", sans-serif;
+    }
+  }
+  .get {
+    h3 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    a {
+      font-family: "DM Sans", sans-serif;
+    }
+    h6 {
+      font-family: "DM Sans", sans-serif;
+    }
+  }
+  .hom {
+    a {
+      font-family: "DM Sans", sans-serif;
+    }
+    p {
+      font-family: "DM Sans", sans-serif;
+    }
+  }
+}
